@@ -3,9 +3,11 @@
 *DO NOT* set the permission to `deny` or `denied` (denied doesn't even exist, yet people keep trying to use it) because this won't work like you expect it to do!!!!
 Also make sure you remove the `vMenu.<submenu>.All` permission node, because 9/10 times when you remove a permission, and after restarting the server it still seems enabled, you forgot to remove the wildcard permission. For example: to remove the player godmode from "everyone", add a `#` in front of `add_ace builtin.everyone "vMenu.PlayerOptions.God" allow` and also add an `#` in front of `add_ace builtin.everyone "vMenu.PlayerOptions.All" allow`.
 
+
 ## Features & Permissions List
 **Almost all features have custom permissions options. Some options without permissions are not listed below, however they are present in the menu itself.**
-#### ⚠ Please note that ALL permissions are `CaSeSeNSItIve`!
+>### ⚠ Please note that ALL permissions are `CaSeSeNSItIve`!
+
 
 ## Global Permissions
 **Notes:**
@@ -35,6 +37,7 @@ Also make sure you remove the `vMenu.<submenu>.All` permission node, because 9/1
 |`vMenu.OnlinePlayers.Kick`|Allows you to kick another player from the server. (Default: moderators only)|Denied|
 |`vMenu.OnlinePlayers.TempBan`|Allows you to ban the player from the server for a custom amount of time, max temp-ban duration: 30 days. (Default: admins only)|Denied\*|
 |`vMenu.OnlinePlayers.PermBan`|Allows you to ban the player from the server forever. (Default: admin only)|Denied\*\*\*\*|
+|`vMenu.OnlinePlayers.Unban`|Allows you to access the "Banned Players" menu to view and unban banned players. (The menu is not actually located in the "Online Players menu", it's in the main menu instead. It is still part of "user management" and thus the permission node is related to "Online Players"). (Allowed by default for admins)|Denied|
 
 ## Player Options
 
@@ -62,6 +65,7 @@ Also make sure you remove the `vMenu.<submenu>.All` permission node, because 9/1
 |`vMenu.VehicleOptions.Menu`|Grants access to the Vehicle Options Menu.|Allowed|
 |`vMenu.VehicleOptions.All`|Grants access to **ALL** `Vehicle Options Menu` options.|Denied|
 |`vMenu.VehicleOptions.God`|Allows you to enable vehicle godmode.|Allowed|
+|`vMenu.VehicleOptions.SpecialGod`|Allows you to enable a special vehicle godmode which repairs your vehicle instantly when it gets damaged, this is required for vehicles like the Phantom Wedge to keep them from slowly losing health even with regular god mode turned on.|Allowed|
 |`vMenu.VehicleOptions.Repair`|Allows you to repair your vehicle.|Allowed|
 |`vMenu.VehicleOptions.Wash`|Allows you to wash/clean your vehicle & set a custom dirt level.|Allowed|
 |`vMenu.VehicleOptions.Engine`|Allows you to toggle your engine on/off.|Allowed|
@@ -83,6 +87,7 @@ Also make sure you remove the `vMenu.<submenu>.All` permission node, because 9/1
 |`vMenu.VehicleOptions.NoHelmet`|Allows you to disable the "automatically equipped" helmets when getting on a bike.|Allowed|
 |`vMenu.VehicleOptions.Lights`|Allows you to enable/disable specific vehicle lights like hazard lights, turn signals, interior lighting, taxi lights or helicopter spotlights.|Allowed|
 |`vMenu.VehicleOptions.Delete`|Allows you to delete your current vehicle.|Allowed|
+|`vMenu.VehicleOptions.Underglow`|Allows you to access the vehicle underglow options submenu.|Allowed|
 
 ## Vehicle Spawner
 
@@ -169,14 +174,13 @@ Also make sure you remove the `vMenu.<submenu>.All` permission node, because 9/1
 |`vMenu.WeaponOptions.Spawn`|Allows you to spawn/remove ANY weapon, denying this will still grant access to the customization options for each weapon. This also allows players to spawn addon weapons.|Allowed|
 |`vMenu.WeaponOptions.SetAllAmmo`|Allows you to bulk set the ammo count in all currently equipped weapons.|Allowed|
 
-**For a list of individual weapon permissions check [this link](https://hastebin.com/pumoxalino.yaml).**
+**For a list of individual weapon permissions check [this link](https://hastebin.com/anowahehub.css).**
 
 ## Misc Settings
 **The `Save Personal Settings` option in the Misc Settings Menu is always allowed, so there's no permission line for that.**
 
 |Permission|Description|Default[\*](#global-permissions)|
 |:-|:-|:-|
-|`vMenu.MiscSettings.Menu`|Grants access to the Misc Settings Menu.|Allowed|
 |`vMenu.MiscSettings.All`|Grants access to **ALL** `Misc Settings Menu` options.|Denied|
 |`vMenu.MiscSettings.ClearArea`|Allows you to reset/clear everything 100m around you in the world.|Allowed|
 |`vMenu.MiscSettings.TeleportToWp`|Allows you to teleport to the waypoint on your map.|Allowed|
