@@ -1,1 +1,1 @@
-# moved to https://docs.vespura.com/vmenu/installation
+# The wiki has been moved to the [vMenu docs](https://docs.vespura.com/vmenu/)
