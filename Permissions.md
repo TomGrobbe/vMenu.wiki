@@ -1,1 +1,1 @@
-# Moved to https://docs.vespura.com/vmenu/permissions-ref
+# The wiki has been moved to the [vMenu docs](https://docs.vespura.com/vmenu/)
